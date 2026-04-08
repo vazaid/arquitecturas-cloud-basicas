@@ -1,0 +1,22 @@
+# Claves de AWS — 
+*.pem
+*.key
+
+# Archivos de configuración con credenciales
+*.env
+.env
+
+# Archivos temporales de Windows
+Thumbs.db
+desktop.ini
+
+# Archivos temporales de VS Code
+.vscode/settings.json
+
+# Archivos de Python compilados
+__pycache__/
+*.pyc
+
+# Archivos de Word y PDF 
+*.docx
+*.pdf
